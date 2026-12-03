@@ -48,9 +48,3 @@ Combino o **desenvolvimento**, **redes** e **pentest** com **automação em Pyth
 <a href="https://www.linkedin.com/in/luis-mar%C3%A7al-b2375231a/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:cf0e0e,50:203a43,100:cf0e0e" />
-
-</div>
