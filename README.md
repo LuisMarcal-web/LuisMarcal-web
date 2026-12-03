@@ -1,15 +1,10 @@
 <div align="center">
 
-<img src="Kali_Linux.jpg" alt="Ambiente Kali Linux" width="100%">
-
-<table>
-  <tr>
-    <td><img src="Hascat.png" alt="hashcat" width="70"></td>
-    <td><h1>LUIS Marçal</h1><b>Cibersegurança | Pentest | Automação</b></td>
-  </tr>
-</table>
+<img src="Luis_Banner.jpg" alt="Luis Marçal - Cibersegurança | Pentest | Automação" width="100%">
 
 </div>
+
+<img align="right" src="Hascat.png" alt="hashcat" width="80">
 
 ## Sobre mim
 
