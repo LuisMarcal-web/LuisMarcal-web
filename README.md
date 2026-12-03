@@ -10,7 +10,7 @@
 
 ## 👤 Sobre mim
 
-<img align="right" src="Hascat.png" alt="hashcat" width="80">
+<img align="right" src="Hydra.png" alt="hydra" width="80">
 
 Estudante de **Engenharia de Software** com foco em **cibersegurança**.
 
