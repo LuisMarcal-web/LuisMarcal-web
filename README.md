@@ -1,7 +1,13 @@
 <div align="center">
-<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=160&section=header&color=0:cf0e0e,50:203a43,100:cf0e0e&text=LUIS%20Mar%C3%A7al&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Ciberseguran%C3%A7a%20%7C%20Pentest%20%7C%20Automa%C3%A7%C3%A3o&descSize=18&descAlignY=60" />
+<img src="Kali_Linux.jpg" alt="Ambiente Kali Linux" width="100%">
+
+<table>
+  <tr>
+    <td><img src="Hascat.png" alt="hashcat" width="70"></td>
+    <td><h1>LUIS Marçal</h1><b>Cibersegurança | Pentest | Automação</b></td>
+  </tr>
+</table>
 
 </div>
 
