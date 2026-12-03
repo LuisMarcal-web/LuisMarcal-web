@@ -22,29 +22,26 @@ Combino **desenvolvimento**, **redes** e **pentest** com **automação em Python
 
 **Sistemas operacionais**
 
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Tails](https://img.shields.io/badge/Tails-56347C?style=for-the-badge&logo=tails&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=kali,windows&theme=dark" alt="Kali e Windows" />
+  <img src="https://img.shields.io/badge/Tails-56347C?style=flat-square&logo=tails&logoColor=white" alt="Tails" />
+</p>
 
 **Linguagens**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+<img src="https://skillicons.dev/icons?i=py,java,c&theme=dark" alt="Python, Java e C" />
 
 **IA e automação**
 
-![Orquestração de IA](https://img.shields.io/badge/Orquestra%C3%A7%C3%A3o_de_IA-6C47FF?style=for-the-badge)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Orquestra%C3%A7%C3%A3o_de_IA-6C47FF?style=flat-square" alt="Orquestração de IA" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
+</p>
 
 **Infraestrutura e apoio**
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
+<img src="https://skillicons.dev/icons?i=docker,mysql,git,github&theme=dark" alt="Docker, MySQL, Git e GitHub" />
 
 ## 📫 Contato
 
